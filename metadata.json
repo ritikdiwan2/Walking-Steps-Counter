@@ -1,0 +1,6 @@
+{
+  "name": "Step Tracker",
+  "description": "A walking step counter app that includes goal setting and historical data visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
